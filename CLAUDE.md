@@ -133,8 +133,8 @@ Components use interface-based extensions:
 
 ### Key Dependencies
 
-- Cairo 2.10.1 (exact version required)
-- StarkNet 2.10.1
+- Cairo 2.12.2 (exact version required)
+- StarkNet 2.12.2
 - OpenZeppelin contracts for token and introspection
 - Optional: Dojo v1.5.1 for game engine features
 
@@ -144,7 +144,6 @@ Components use interface-based extensions:
 - All packages use workspace versioning (1.5.1)
 - Interface IDs are defined as constants (e.g., `IMINIGAME_ID`)
 - Events are emitted for all state changes
-
 
 ## Testing Requirements
 
@@ -312,4 +311,3 @@ Workflow checklist:
 - When the "simple" fix becomes a major refactoring
 
 Remember: Breaking working code while trying to fix broken code is worse than leaving the broken code alone.
-
