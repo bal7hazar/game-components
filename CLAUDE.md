@@ -133,8 +133,8 @@ Components use interface-based extensions:
 
 ### Key Dependencies
 
-- Cairo 2.12.2 (exact version required)
-- StarkNet 2.12.2
+- Cairo 2.13.1 (exact version required)
+- StarkNet 2.13.1
 - OpenZeppelin contracts for token and introspection
 - Optional: Dojo v1.5.1 for game engine features
 
